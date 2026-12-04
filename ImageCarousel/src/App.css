@@ -1,0 +1,55 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #e9eef5;
+}
+
+.carousel-container {
+  text-align: center;
+  margin-top: 80px;
+}
+
+.carousel-container h1 {
+  margin-bottom: 30px;
+  color: #222;
+}
+
+.carousel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+.carousel img {
+  width: 500px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.carousel button {
+  padding: 12px 18px;
+  font-size: 22px;
+  cursor: pointer;
+  border: none;
+  border-radius: 50%;
+  background: #2563eb;
+  color: white;
+}
+
+.carousel button:hover {
+  background: #1e40af;
+}
+
+.carousel-container p {
+  margin-top: 20px;
+  font-size: 16px;
+}
